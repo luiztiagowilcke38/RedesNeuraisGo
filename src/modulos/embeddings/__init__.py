@@ -1,0 +1,6 @@
+# Módulos de Embeddings
+from .modulo_11_embedding_temporal import EmbeddingTemporal
+from .modulo_12_embedding_espacial import EmbeddingEspacial
+from .modulo_13_embedding_climatico import EmbeddingClimatico
+from .modulo_14_embedding_topografico import EmbeddingTopografico
+from .modulo_15_fusao_embeddings import FusaoEmbeddings
